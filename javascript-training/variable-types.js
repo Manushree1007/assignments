@@ -1,11 +1,11 @@
 
-let empname = "Manu";
+let empName = "Manu";
 
 {
-  let empcode = 1;
+  let empCode = 1;
 
-  console.log(empname);
-  console.log(empcode);
+  console.log(empName);
+  console.log(empCode);
 }
 
 console.log(empcode);
