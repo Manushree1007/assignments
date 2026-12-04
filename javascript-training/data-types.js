@@ -88,7 +88,7 @@ let Agenumber = [20, 22, 24];
 
 let namesAndAgenumber = ["Manu", 20 , "Anu", 22, "Sanu", 24];
 
-console.log(namesAndAgenumber[2]);
+console.log(namesAndAgenumber[2][0]);
 
 console.log(namesAndAgenumber[3]);
 
