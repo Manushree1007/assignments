@@ -60,6 +60,16 @@ let empsalary = 1000;
 empsalary = null;
 console.log(empsalary);
 
+//symbol
+
+let country = Symbol();
+
+let empDatabase={
+  "product":"laptop",
+  "id":"hsb123",
+  [country]:"India"
+}
+console.log(empDatabase);
 //Non primitive data type
 
 //Object
@@ -94,6 +104,7 @@ console.log(namesAndAgenumber[3]);
 
 let naa = [["Manu",20], ["Anu",22], ["Sanu",24]];
 console.log(naa[0][0]);
+
 
 
 
