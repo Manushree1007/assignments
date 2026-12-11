@@ -78,3 +78,7 @@ console.log(currentDate);
 
 let currentday = empDate.getDay();
 console.log(currentday);
+
+
+//Symbol
+

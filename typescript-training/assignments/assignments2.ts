@@ -53,8 +53,7 @@ Computer Graphics=90
 */
 
 
-let semesters = [
-
+let semesters: [any] = [
   //sem1
   [
     ["Mathematics", 78],
