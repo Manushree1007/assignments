@@ -176,9 +176,16 @@ let char2:{[key:string]:number}={};
 for(let key of input2){
   char2[key]= (char2[key] || 0)+1;
 }
-for(let key of input2){
-  if(char2[key]>1){
-    console.log(key);
-  }
+//for(let key of char2){
+  //if(char2[key]>1){
+   // console.log(key);
+//  }
   
-}
+//}
+
+//arrays
+// find the largest number in the array
+
+let input3:number[]=[10,45,23,89,12];
+
+
